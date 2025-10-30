@@ -1,0 +1,276 @@
+/* Reset simples e caixa */
+html,
+body {
+  box-sizing: border-box;
+}
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+body {
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  color: #222222;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+/* Cabeçalho */
+.header {
+  display: block;
+  background: #6a4a2c;
+}
+.header-container {
+  display: block;
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.2rem 0;
+}
+.logo {
+  display: inline;
+}
+.logo img {
+  display: inline;
+  height: 2rem;
+}
+.menu {
+  display: inline;
+  float: right;
+}
+.menu a {
+  display: inline;
+  margin-left: 1.2rem;
+  text-decoration: none;
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 0.08rem;
+}
+
+/* Hero com imagem e sobreposição */
+.hero {
+  display: block;
+  position: relative;
+  height: 78vh;
+}
+.hero img {
+  display: block;
+  width: 100%;
+}
+.hero-overlay {
+  position: absolute;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(90deg, rgba(0,0,0,0.3) 0%, rgba(22,106,140,0.45) 60%, rgba(255,255,255,0) 100%);
+}
+.hero-text {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 35%;
+  color: #ffffff;
+  text-align: center;
+}
+.hero-text h1 {
+  display: block;
+  margin: 0;
+  padding: 0.5rem 1.2rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 3rem;
+  letter-spacing: 0.25rem;
+  line-height: 1.1;
+}
+
+/* Seções em fundo branco com conteúdo centralizado */
+.section {
+  display: block;
+  background: #ffffff;
+  padding: 3.5rem 0;
+}
+.section-content {
+  display: block;
+  width: 92%;
+  max-width: 880px;
+  margin: 0 auto;
+  text-align: center;
+}
+.section-content h2 {
+  display: block;
+  margin: 0 0 1.2rem 0;
+  text-transform: uppercase;
+  letter-spacing: 0.1rem;
+}
+.section-content p {
+  display: block;
+  margin: 0 auto;
+  max-width: 70%;
+}
+
+/* Blocos de imagem com frase sobreposta */
+.image-section {
+  display: block;
+  position: relative;
+  height: 40vh;
+}
+.image-section img {
+  display: block;
+  width: 100%;
+}
+.image-text {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 12%;
+  background: rgba(255,255,255,0.9);
+  padding: 0.6rem 1rem;
+  box-shadow: 0 0.4rem 1rem rgba(0,0,0,0.15);
+  text-align: center;
+}
+.image-text p {
+  display: block;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.1rem;
+}
+
+/* Contato com imagem de fundo e bloco sobreposto */
+.contact-section {
+  display: block;
+  position: relative;
+  height: 65vh;
+}
+.contact-section img {
+  display: block;
+  width: 100%;
+}
+.contact-overlay {
+  position: absolute;
+  left: 5%;
+  right: 5%;
+  top: 12%;
+  background: rgba(255,255,255,0.95);
+  padding: 1.5rem;
+  width: 90%;
+  max-width: 520px;
+  text-align: center;
+  box-shadow: 0 0.6rem 1.2rem rgba(0,0,0,0.2);
+}
+.contact-overlay h2 {
+  display: block;
+  margin: 0 0 0.5rem 0;
+  text-transform: uppercase;
+  letter-spacing: 0.1rem;
+}
+.contact-info p {
+  display: block;
+  margin: 0.2rem 0;
+}
+
+.map-frame {
+  display: block;
+  margin-top: 1rem;
+}
+.map-frame iframe {
+  display: block;
+  width: 100%;
+  box-shadow: 0 0.4rem 1rem rgba(0,0,0,0.1);
+}
+
+/* Horários */
+.hours-section {
+  display: block;
+  background: #111111;
+  color: #ffffff;
+  padding: 3rem 0;
+  background-image: url('./assets/parallax-imagem5.jpg');
+  background-size: cover;
+  background-position: center;
+}
+.hours-section h2 {
+  display: block;
+  text-align: center;
+  margin: 0 0 1.5rem 0;
+  letter-spacing: 0.1rem;
+}
+.hours-table {
+  display: block;
+  width: 90%;
+  max-width: 720px;
+  margin: 0 auto;
+  background: rgba(17,17,17,0.7);
+  padding: 1rem;
+  box-shadow: 0 0.6rem 1.2rem rgba(0,0,0,0.3);
+}
+.hours-row {
+  display: block;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+.hours-row:last-child {
+  border-bottom: none;
+}
+.day {
+  display: inline;
+  color: #ffffff;
+}
+.dots {
+  display: inline;
+  margin: 0 1%;
+  color: rgba(255,255,255,0.4);
+}
+.time {
+  display: inline;
+  float: right;
+  color: #ffffff;
+}
+
+/* Rodapé */
+.footer {
+  display: block;
+  background: #24170f;
+  color: #ffffff;
+  text-align: center;
+  padding: 1.5rem 0 3.5rem 0;
+  position: relative;
+}
+.footer p {
+  display: block;
+  margin: 0.2rem 0;
+}
+.scroll-top {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  background: #6a4a2c;
+  padding: 0.3rem;
+  box-shadow: 0 0.4rem 0.8rem rgba(0,0,0,0.25);
+}
+.scroll-top a {
+  display: inline;
+  color: #ffffff;
+  text-decoration: none;
+}
+.scroll-top img {
+  display: inline;
+  height: 1.2rem;
+  vertical-align: middle;
+}
+
+/* Pequenas utilidades */
+img {
+  border: 0;
+}
+
+/* Parallax backgrounds */
+.parallax {
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+}
+.hero-bg { background-image: url('./assets/parallax-imagem1.png'); }
+.image-2 { background-image: url('./assets/parallax-imagem2.jpg'); }
+.image-3 { background-image: url('./assets/parallax-imagem3.jpg'); }
+.contact-bg { background-image: url('./assets/parallax-imagem4.png'); }
