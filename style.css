@@ -179,6 +179,19 @@ body {
   box-shadow: 0 0.4rem 1rem rgba(0,0,0,0.1);
 }
 
+.map-link {
+  display: block;
+  margin-top: 1rem;
+}
+.map-btn {
+  display: inline;
+  background: #6a4a2c;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  box-shadow: 0 0.3rem 0.6rem rgba(0,0,0,0.2);
+}
+
 /* Horários */
 .hours-section {
   display: block;
